@@ -2,8 +2,6 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from routes import router
 
-import utils.transport
-import utils.session
 app = FastAPI(title="Motor Sensor API")
 
 app.add_middleware(
